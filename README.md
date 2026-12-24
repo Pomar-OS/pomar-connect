@@ -10,7 +10,7 @@ Faz parte do **[Pomar OS](https://github.com/Pomar-OS/pomar-os)**, que dá o jei
 
 ## O que faz
 
-- ⌘K no Celeiro ou pela Colheita; Favoritos e Recentes
+- ⌘K nos Arquivos ou pelos Apps; Favoritos e Recentes
 - Acha os servidores da rede sozinho (Avahi e NetBIOS)
 - Senha guardada nas Chaves do sistema (KWallet), nunca no endereço
 - "Reconectar ao iniciar a sessão" mapeia o compartilhamento em ~/Servidores/<nome>

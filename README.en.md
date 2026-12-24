@@ -10,7 +10,7 @@ Part of **[Pomar OS](https://github.com/Pomar-OS/pomar-os)**, which brings the M
 
 ## What it does
 
-- ⌘K in Celeiro or from Colheita; Favorites and Recents
+- ⌘K in Files or from Apps; Favorites and Recents
 - Finds the servers on your network by itself (Avahi and NetBIOS)
 - Passwords are kept in the system keychain (KWallet), never in the address
 - "Reconnect at login" maps the share to ~/Servidores/<name>
