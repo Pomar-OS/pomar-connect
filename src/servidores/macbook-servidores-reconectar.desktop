@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Reconectar servidores
+Comment=Monta os compartilhamentos de rede marcados para reconectar ao iniciar a sessão
+Exec=/usr/local/bin/macbook-servidores --reconectar
+Icon=network-workgroup
+NoDisplay=true
+X-KDE-autostart-phase=2
+X-GNOME-Autostart-enabled=true

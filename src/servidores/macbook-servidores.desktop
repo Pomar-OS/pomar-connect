@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Conectar ao Servidor
+GenericName=Servidores de rede
+Comment=Conectar a servidores da rede (SMB, SFTP, FTP, WebDAV, NFS) e mapear compartilhamentos
+Exec=/usr/local/bin/macbook-servidores %u
+Icon=network-workgroup
+Categories=Qt;Network;FileTransfer;
+Keywords=smb;samba;nas;sftp;ftp;webdav;nfs;rede;servidor;mapear;compartilhamento;
+StartupWMClass=macbook-servidores
